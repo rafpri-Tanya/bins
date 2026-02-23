@@ -1,0 +1,10 @@
+@model BinStoreScanner.Core.Scan
+<h2>Scan Details</h2>
+@if(Model == null){<p>Not found</p>} else {
+<p>Status: @Model.Status</p>
+<p>Barcode: @Model.BarcodeValue</p>
+<p>OCR: @Model.OcrText</p>
+<table><thead><tr><th>Rank</th><th>Title</th><th>Confidence</th></tr></thead><tbody>
+@foreach(var c in Model.Candidates.OrderBy(x=>x.Rank)){<tr><td>@c.Rank</td><td>@c.Title</td><td>@c.Confidence</td></tr>}
+</tbody></table>
+}

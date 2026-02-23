@@ -1,0 +1,6 @@
+@BinStoreScanner.MlServicePythonProxy_HostAddress = http://localhost:5159
+
+GET {{BinStoreScanner.MlServicePythonProxy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

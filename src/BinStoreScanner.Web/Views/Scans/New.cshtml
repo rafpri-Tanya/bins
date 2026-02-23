@@ -1,0 +1,7 @@
+@{ ViewData["Title"] = "New Scan"; }
+<h2>New Scan</h2>
+<form method="post" enctype="multipart/form-data">
+  <input type="file" name="files" multiple accept="image/*" required />
+  <button type="submit">Upload & Process</button>
+</form>
+@if(ViewBag.Result != null){ <pre>@ViewBag.Result</pre> }

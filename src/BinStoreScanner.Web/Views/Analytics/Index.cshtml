@@ -1,0 +1,7 @@
+<h2>Analytics Dashboard</h2>
+<p>Total scans: @ViewBag.Total</p>
+<p>Success scans: @ViewBag.Success</p>
+<h3>Top Brands</h3>
+<ul>
+@foreach(var b in ViewBag.TopBrands){ <li>@b.Brand (@b.Count)</li> }
+</ul>

@@ -1,0 +1,4 @@
+- Never hardcode API keys.
+- Keep keys in environment variables or a secret manager.
+- Do not store production tokens in chat logs, agent configs, or committed files.
+- Enable HTTPS in IIS, set secure cookies, and lock down app pool identity.
